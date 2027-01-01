@@ -1,6 +1,20 @@
-# Atomised Books
+# Atomised
 
-Turn an idea or manuscript into a page-turning illustrated storybook. Edit 15 spreads and download a free A5 reading PDF with two covers and 32 interior pages.
+Design physical products with the AI you already use. Start with an idea, sketch, manuscript, model or existing artwork. Plan one object or work through a whole set, down to the pieces that need to fit together.
+
+[Start a project](https://atomised.ai/ideas) · [Product design skill](skills/atomised/SKILL.md) · [See examples](https://atomised.ai/agents)
+
+## What could you make?
+
+- [A travel game](https://atomised.ai/ideas#game) — scale the board, check pawn sizes and fit everything into one box.
+- [A club collection](https://atomised.ai/ideas#club) — adapt an emblem to shirts, stickers, mugs and prints.
+- [A custom insert](https://atomised.ai/ideas#tray) — use measured dimensions to plan a fitted 3D part.
+- [A miniature painting kit](https://atomised.ai/ideas#paint) — design the figure, brush holder and guide.
+- [A keepsake](https://atomised.ai/ideas#trip) — turn a favourite route into a relief map or pendant.
+
+The plugin gives your assistant a design skill for building a reusable project brief, checking dimensions and identifying what still needs a physical test. The hosted tools currently create illustrated storybook proofs. You can download a real reading PDF. Physical orders are simulated.
+
+> Turn my tabletop game into a pocket edition. Give me a parts list, show how the board folds and tell me which measurements would confirm that it fits.
 
 [Make a book](https://atomised.ai/books) · [Choose your assistant](https://atomised.ai/connect) · [Installation](https://atomised.ai/install) · [Privacy](https://atomised.ai/privacy)
 

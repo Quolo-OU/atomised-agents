@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "atomised",
-  "version": "1.0.2",
-  "description": "Create and revise illustrated storybook proofs and download PDFs. Physical orders are simulated.",
+  "version": "1.1.0",
+  "description": "Design physical products from ideas and files. Plan prints, games, merchandise, jewellery and custom parts. Preview illustrated books and download PDFs.",
   "author": {
     "name": "Atomised",
     "url": "https://atomised.ai"
