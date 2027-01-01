@@ -3,14 +3,7 @@
   "mcpServers": {
     "atomised": {
       "type": "streamable-http",
-      "url": "https://mcp.atomised.ai/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "none"
-          }
-        }
-      }
+      "url": "https://mcp.atomised.ai/mcp"
     }
   }
 }
