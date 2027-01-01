@@ -1,10 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Quolo-OU/atomised",
-  "title": "Atomised Books",
-  "description": "Create and revise illustrated storybook proofs and download PDFs. Physical orders are simulated.",
-  "repository": {"url": "https://github.com/Quolo-OU/atomised-agents", "source": "github"},
+  "title": "Atomised",
+  "description": "Plan physical products with the design skill. MCP tools create illustrated books and PDF proofs.",
+  "repository": {
+    "url": "https://github.com/Quolo-OU/atomised-agents",
+    "source": "github"
+  },
   "websiteUrl": "https://atomised.ai/connect",
-  "version": "1.0.0",
-  "remotes": [{"type": "streamable-http", "url": "https://mcp.atomised.ai/mcp"}]
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.atomised.ai/mcp"
+    }
+  ]
 }

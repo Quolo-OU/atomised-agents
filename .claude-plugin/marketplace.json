@@ -4,13 +4,13 @@
     "name": "Atomised"
   },
   "metadata": {
-    "description": "Create and revise illustrated storybook proofs and download PDFs. Physical orders are simulated."
+    "description": "Plan physical products with the design skill. MCP tools create illustrated books and PDF proofs."
   },
   "plugins": [
     {
       "name": "atomised",
       "source": "./plugins/atomised",
-      "description": "Create and revise illustrated storybook proofs and download PDFs. Physical orders are simulated."
+      "description": "Design physical products from ideas and files. Plan prints, games, merchandise, jewellery and custom parts. Preview illustrated books and download PDFs."
     }
   ]
 }
