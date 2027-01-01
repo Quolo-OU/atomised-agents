@@ -30,6 +30,16 @@ Review the connection and refresh your tools. Ask for the book guide, then try t
 
 > Use Atomised to preview the sample storybook. Show me the proof link and stop there.
 
+> Make a fictional book about a lighthouse that gets lost. Use the preset scenes, show me the proof and stop before ordering.
+
+> In that proof, give spread four a starlit sky and change its line to “For once, the lighthouse let the stars lead.” Show me the updated edition.
+
+## Help and security
+
+If the tools are missing, refresh the session, check that the plugin is enabled and check for a duplicate server. If an administrator has disabled remote tools, use the browser editor. Start from a saved project if a hosted link has expired.
+
+Use [GitHub issues](https://github.com/Quolo-OU/atomised-agents/issues) for support. Report security issues [privately](https://github.com/Quolo-OU/atomised-agents/security/advisories/new). Keep any book references, private files and personal details out of reports.
+
 ## What to expect
 
 The hosted pilot is for fictional, non-sensitive text only. Anyone with a proof link can read the book and simulate confirmation. Unconfirmed links last one hour and mock receipts last one day. **No payment or physical delivery.** Never include proof links or personal details in issues.
