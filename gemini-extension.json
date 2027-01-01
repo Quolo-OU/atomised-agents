@@ -1,6 +1,6 @@
 {
   "name": "atomised",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "mcpServers": {
     "atomised": {
       "httpUrl": "https://mcp.atomised.ai/mcp"
