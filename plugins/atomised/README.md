@@ -16,7 +16,7 @@ The plugin gives your assistant a design skill for building a reusable project b
 
 > Turn my tabletop game into a pocket edition. Give me a parts list, show how the board folds and tell me which measurements would confirm that it fits.
 
-[Make a book](https://atomised.ai/books) · [Choose your assistant](https://atomised.ai/connect) · [Installation](https://atomised.ai/install) · [Privacy](https://atomised.ai/privacy)
+[Make a book](https://atomised.ai/books) · [Choose your assistant](https://atomised.ai/connect) · [Privacy](https://atomised.ai/privacy) · [Terms](https://atomised.ai/terms)
 
 ## Try it without a connection
 
@@ -24,21 +24,7 @@ Open the [sample project](https://atomised.ai/sample.atomised.json) in Books or 
 
 > Turn my story into an editable Atomised project. Preserve my wording and give me the file to open in Books.
 
-## Connect one way
-
-The remote server is hosted at `https://mcp.atomised.ai/mcp` using Streamable HTTP. No API key or local server is needed. Check for an existing connection before adding one.
-
-| Client | Setup |
-| --- | --- |
-| ChatGPT | [Add a custom server](https://atomised.ai/connect#chatgpt) where enabled |
-| Claude and Claude Duet | [Set up a Claude connector](https://atomised.ai/connect#claude) |
-| Cursor | [Open the installation link](https://atomised.ai/connect#cursor) |
-| GitHub Copilot | [Open in VS Code](https://atomised.ai/connect#copilot) |
-| Meta Muse Code | [Remote configuration](https://atomised.ai/connect#muse) |
-| Gemini CLI | `gemini extensions install https://github.com/Quolo-OU/atomised-agents` on supported accounts |
-| Google Antigravity | `agy plugin install https://github.com/Quolo-OU/atomised-agents` |
-| Claude Code | `claude plugin marketplace add Quolo-OU/atomised-agents` then `claude plugin install atomised@atomised-tools` |
-| Codex | `codex plugin marketplace add Quolo-OU/atomised-agents` then `codex plugin add atomised@atomised-tools` |
+## Try a connected book
 
 Review the connection and refresh your tools. Ask for the book guide, then try this request.
 
@@ -57,5 +43,3 @@ Use [GitHub issues](https://github.com/Quolo-OU/atomised-agents/issues) for supp
 ## What to expect
 
 The hosted pilot is for fictional, non-sensitive text only. Anyone with a proof link can read the book and simulate confirmation. Unconfirmed links last one hour and mock receipts last one day. **No payment or physical delivery.** Never include proof links or personal details in issues.
-
-The plugins contain instructions and remote server definitions. There are no installation scripts or local processes. These are direct distribution options. Official directory availability varies by client.
