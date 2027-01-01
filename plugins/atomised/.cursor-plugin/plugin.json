@@ -1,6 +1,6 @@
 {
   "name": "atomised",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Create and revise illustrated storybook proofs and download PDFs. Physical orders are simulated.",
   "author": {
     "name": "Atomised",
