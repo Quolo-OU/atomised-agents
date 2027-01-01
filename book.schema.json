@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomised.ai/book.schema.json",
+  "title": "Atomised Books v1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40,
+      "pattern": "^(?=.*\\S)(?!.*\\S{26})[ -;=?-~ -ÿ€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘’“”•–—˜™š›œžŸ]+$"
+    },
+    "byline": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 30,
+      "pattern": "^(?=.*\\S)(?!.*\\S{26})[ -;=?-~ -ÿ€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘’“”•–—˜™š›œžŸ]+$"
+    },
+    "dedication": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 115,
+      "pattern": "^(?=.*\\S)(?!.*\\S{26})[ -;=?-~ -ÿ€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘’“”•–—˜™š›œžŸ]+$"
+    },
+    "palette": {
+      "enum": [
+        "lagoon",
+        "apricot",
+        "midnight"
+      ]
+    },
+    "pages": {
+      "type": "array",
+      "minItems": 15,
+      "maxItems": 15,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 240,
+        "pattern": "^(?=.*\\S)(?!.*\\S{26})[ -;=?-~ -ÿ€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘’“”•–—˜™š›œžŸ]+$"
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 15,
+      "maxItems": 15,
+      "items": {
+        "enum": [
+          "village",
+          "boat",
+          "mountains",
+          "forest",
+          "whale",
+          "light",
+          "islands",
+          "stars"
+        ]
+      }
+    }
+  },
+  "required": [
+    "title",
+    "byline",
+    "dedication",
+    "palette",
+    "pages",
+    "scenes"
+  ]
+}

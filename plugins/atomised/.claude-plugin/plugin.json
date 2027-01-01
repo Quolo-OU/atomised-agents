@@ -1,0 +1,12 @@
+{
+  "name": "atomised",
+  "version": "1.0.0",
+  "description": "Create and revise illustrated storybook proofs and download PDFs. Physical orders are simulated.",
+  "author": {
+    "name": "Atomised",
+    "url": "https://atomised.ai"
+  },
+  "homepage": "https://atomised.ai/connect",
+  "repository": "https://github.com/Quolo-OU/atomised-agents",
+  "privacyPolicyUrl": "https://atomised.ai/privacy"
+}

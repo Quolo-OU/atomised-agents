@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "atomised": {
+      "type": "http",
+      "url": "https://mcp.atomised.ai/mcp"
+    }
+  }
+}

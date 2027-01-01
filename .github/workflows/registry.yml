@@ -1,0 +1,23 @@
+name: Publish Atomised MCP metadata
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'Quolo-OU/atomised-agents'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Verify public metadata and publish with short-lived identity
+        run: |
+          curl -fsS https://atomised.ai/server.json | cmp - server.json
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.68/mcp-publisher_linux_amd64.tar.gz -o publisher.tgz
+          echo 'fa5afe0e023bebf4e009d22a719542de96854914d0337d4e619867196c31f362  publisher.tgz' | sha256sum -c -
+          tar -xzf publisher.tgz mcp-publisher
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

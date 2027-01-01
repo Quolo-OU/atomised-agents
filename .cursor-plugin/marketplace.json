@@ -1,0 +1,16 @@
+{
+  "name": "atomised-tools",
+  "owner": {
+    "name": "Atomised"
+  },
+  "metadata": {
+    "description": "Create and revise illustrated storybook proofs and download PDFs. Physical orders are simulated."
+  },
+  "plugins": [
+    {
+      "name": "atomised",
+      "source": "plugins/atomised",
+      "description": "Create and revise illustrated storybook proofs and download PDFs. Physical orders are simulated."
+    }
+  ]
+}
