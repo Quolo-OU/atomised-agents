@@ -7,12 +7,13 @@ Design physical products with the AI you already use. Start with an idea, sketch
 ## What could you make?
 
 - [A travel game](https://atomised.ai/ideas#game) — scale the board, check pawn sizes and fit everything into one box.
+- [A floating village](https://atomised.ai/mug-mockup#m1?front=harbour-day&back=harbour-night&size=large) — turn the mug from day to night and see the same illustration on a print and a notebook.
 - [A club collection](https://atomised.ai/ideas#club) — adapt an emblem to shirts, stickers, mugs and prints.
 - [A custom insert](https://atomised.ai/ideas#tray) — use measured dimensions to plan a fitted 3D part.
 - [A miniature painting kit](https://atomised.ai/ideas#paint) — design the figure, brush holder and guide.
 - [A keepsake](https://atomised.ai/ideas#trip) — turn a favourite route into a relief map or pendant.
 
-The plugin gives your assistant a design skill for building a reusable project brief, checking dimensions and identifying what still needs a physical test. The hosted tools currently create illustrated storybook proofs. You can download a real reading PDF. Physical orders are simulated.
+The plugin gives your assistant a design skill for building a reusable project brief, checking dimensions and identifying what still needs a physical test. You can turn a story into an illustrated book and download a reading PDF. For a mug, the assistant can plan the right artwork format, show a preview and revise it with you. Agents with image and file tools can share a small generated artwork copy with permission for one hour. Physical orders are simulated.
 
 > Turn my tabletop game into a pocket edition. Give me a parts list, show how the board folds and tell me which measurements would confirm that it fits.
 
