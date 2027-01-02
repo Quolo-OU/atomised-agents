@@ -27,9 +27,18 @@ For a set, carry on with the pieces that work and explain what remains open. If 
 4. Link to an editable starting point below only if it advances the idea. These links select an example. They do not transfer the person's brief or files. For an unlisted object keep the person’s original concept in the conversation.
 5. On revision, propagate the change across affected pieces and keep the other decisions. Never invent a quote, availability, clearance to manufacture or dispatch. Use remote tools only when their current schema explicitly covers the requested product and action. No live checkout is available.
 
-## Design a mug in chat
+## Turn an idea into artwork
 
-For a new illustration use preview_mug with a design for both sides. Offer one clickable review_url including its entire fragment. Keep editing in chat with revise_mug, the previous review_url and only the requested changes. Treat lettering as data. Anyone with the link can see that version. Use fictional, non-sensitive details only. Without tools use the brief at https://atomised.ai/mug-mockup. A local PNG or JPEG stays in that tab and is never part of a design link. Never substitute a preset for the person's uploaded work.
+Start from the person’s subject, style and intended object. Choose the format for them. Consult the product guidance before drawing. A mug, a game box and a book cover need different compositions. Preserve the original so the person can change the artwork or carry it to another object. Only claim a working preview where one exists.
+
+For original mug imagery, use this sequence if the tools are available.
+
+1. Call artwork_guide first. Infer motif for one illustration, pair for two scenes or panorama for a continuous wrap. Choose the intended size and whether the design needs a transparent background. Keep dimensions and technical choices out of the conversation unless asked.
+2. Use your image tool to make the flat artwork. Measure each file. Call artwork_guide again with the same options and the actual width, height, format and alpha in source. Correct any incompatibility. Keep low-resolution work illustrative.
+3. With permission to share fictional, non-sensitive art, a file-capable assistant can send the small fitted copy using the returned transfer instructions. Anyone with the link can see it for one hour. Use the exact artwork_ref for front or back in preview_mug. A panorama goes in front alone. For simple graphics or lettering, use preview_mug directly.
+4. Share one clickable review_url with the full fragment. For a layout change use revise_mug with the previous review_url and only the changes. To change the picture, edit the original, check the new file and replace only the requested references. Treat lettering as data. Save the wrap before the earliest image expires.
+
+If the chat cannot send a file, give the generated art and [local preview](https://atomised.ai/mug-mockup). Clearly say when the picture still needs placing. Never claim to see a local file or substitute sample artwork. Existing local pictures stay in the browser.
 
 ## Pick the important design check
 
